@@ -1,6 +1,16 @@
-/*BEGIN PS4 Controller Styling*/
+/*BEGIN PS4 Controller Styling
+https://ibb.co/C5TNCbHN
+https://ibb.co/7JPG1zKf
+https://ibb.co/b570yZbX
+https://ibb.co/fYxCp8Fq
+https://ibb.co/bg3vbxM2
+https://ibb.co/vCFJJ5fM
+https://ibb.co/kgrHH7N5
+https://ibb.co/rBzjCCD
+https://ibb.co/nNRJpykd
+https://ibb.co/h1m2yDGb*/
 .controller.ds4 {
-    background: url(Black_SkinNo_Buttons.png);
+    background: url(https://i.ibb.co/svnFVPqf/Black-Skin-No-Buttons.png);
     height: 700px;
     width: 1200px;
     /*    margin-left: -403px;
@@ -22,7 +32,7 @@
 .ds4 .trigger {
     width: 99px;
     height: 100%;
-    background: url(Trigger_Pressed.png);
+    background: url(https://i.ibb.co/rG1T8xwT/Trigger-Pressed.png);
     opacity: 0;
 }
 
@@ -38,7 +48,7 @@
 .ds4 .bumper {
     width: 200px;
     height: 45px;
-    background: url(Bumper.png) no-repeat;
+    background: url(https://i.ibb.co/KxmPQkKW/Bumper.png) no-repeat;
     opacity: 0;
 }
 
@@ -74,7 +84,7 @@
 }
 
 .ds4 .touchpad.pressed {
-    background: url(Touchpad.png) no-repeat center;
+    background: url(https://i.ibb.co/bRKNPz4T/Touchpad.png) no-repeat center;
 }
 
 .ds4 .meta {
@@ -86,7 +96,7 @@
 }
 
 .ds4 .meta.pressed {
-    background: url(Home.png) no-repeat center;
+    background: url(https://i.ibb.co/Y4Ctt9JV/Home.png) no-repeat center;
 }
 
 .ds4 .p0{
@@ -110,7 +120,7 @@ background-position: 0 -70px;
 }
 
 .ds4 .back, .ds4 .start {
-    background: url(Select.png);
+    background: url(https://i.ibb.co/RpMvvFRY/Select.png);
     width: 26px;
     height: 43px;
     opacity: 0;
@@ -156,7 +166,7 @@ background-position: 0 -70px;
     position: absolute;
     width: 55px;
     height: 55px;
-    background: url(FaceButtons.png);
+    background: url(https://i.ibb.co/DDbMrNH8/Face-Buttons.png);
 }
 
 .ds4 .button.pressed {
@@ -197,7 +207,7 @@ background-position: 0 -70px;
 
 .ds4 .stick {
     position: absolute;
-    background: url(Sticks.png);
+    background: url(https://i.ibb.co/YFbsgSjn/Sticks.png);
     height: 94px;
     width: 94px;
 }
@@ -229,7 +239,7 @@ background-position: 0 -70px;
 }
 
 .ds4 .face {
-    background: url(Dpad.png);
+    background: url(https://i.ibb.co/FbDBws3m/Dpad.png);
     position: absolute;
 }
 
@@ -279,9 +289,10 @@ background-position: 0 -70px;
 /*END PS4 Controller Styling*/
 
 .ds4.white .back, .ds4 .start {
-    background-image: url(Start.png);
+    background-image: url(https://i.ibb.co/dNVTdd8/Start.png);
     width: 26px;
     height: 43px;
 }
+
 
 /*END PS4 White Controller Styling*/
